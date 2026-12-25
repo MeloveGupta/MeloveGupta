@@ -2,8 +2,8 @@
 <a href="https://github.com/LibreOffice/core/commit/db50c5688b39565dd9cebcab2ca6658c4d2a1919"><picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MeloveGupta/MeloveGupta/main/assets/intro-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MeloveGupta/MeloveGupta/main/assets/intro-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MeloveGupta/MeloveGupta/main/assets/intro-phone-light.svg"><img src="https://raw.githubusercontent.com/MeloveGupta/MeloveGupta/main/assets/intro-light.svg" width="100%" align="top" alt="A spreadsheet app used by millions sometimes got numbers wrong for 13 years, and I fixed it. And now my fix ships with it."></picture></a>
 </p>
 
-I’m Melove Gupta, a CSE Undergrad studying Computer Science. 
-And BTW the app that I am talking about above is LibreOffice. [See the fix](https://github.com/LibreOffice/core/commit/db50c5688b39565dd9cebcab2ca6658c4d2a1919)
+<h3> I’m Melove Gupta, a CSE Undergrad studying Computer Science. </h3>
+<h4> And BTW the app that I am talking about above is LibreOffice. [See the fix](https://github.com/LibreOffice/core/commit/db50c5688b39565dd9cebcab2ca6658c4d2a1919) </h4>
 
 <p>
 <a href="https://melovegupta.tech"><picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MeloveGupta/MeloveGupta/main/assets/pr-head-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MeloveGupta/MeloveGupta/main/assets/pr-head-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MeloveGupta/MeloveGupta/main/assets/pr-head-phone-light.svg"><img src="https://raw.githubusercontent.com/MeloveGupta/MeloveGupta/main/assets/pr-head-light.svg" width="100%" align="top" alt="Add Melove to your team"></picture></a>
